@@ -3,7 +3,7 @@ Transcriptomic Profiling of Extracellular Vesicles Released by Human Bronchial E
 
 ## Quick use
 
-Test data has been included to allow functionality testing of the workflow. N.B. This will not produce the same results produced by the study.
+Test data has been pre-loaded into the workflow file paths to allow functionality testing. N.B. This will not generate the same results presented in the study.
 
 **1. Create environments:**
 
@@ -103,18 +103,18 @@ The following scripts are used for **only** primary HBEC analysis:
 | PBS | 1 | NGS-110-028_S28_R1_001 | gzipped FASTQ |
 | PBS | 2 | NGS-110-016_S16_R1_001 | gzipped FASTQ |
 | PBS | 3 | NGS-110-007_S7_R1_001 | gzipped FASTQ |
-| 0_005_ug_mL_Protease | 1 | NGS-110-029_S29_R1_001 | gzipped FASTQ |
-| 0_005_ug_mL_Protease | 2 | NGS-110-017_S17_R1_001 | gzipped FASTQ |
-| 0_005_ug_mL_Protease | 3 | NGS-110-011_S11_R1_001 | gzipped FASTQ |
-| 0_08_ug_mL_Protease | 1 | NGS-110-012_S12_R1_001 | gzipped FASTQ |
-| 0_08_ug_mL_Protease | 2 | NGS-110-025_S25_R1_001 | gzipped FASTQ |
-| 0_08_ug_mL_Protease | 3 | NGS-110-006_S6_R1_001 | gzipped FASTQ |
-| 2_ug_mL_Protease | 1 | NGS-110-004_S4_R1_001 | gzipped FASTQ |
-| 2_ug_mL_Protease | 2 | NGS-110-026_S26_R1_001 | gzipped FASTQ |
-| 2_ug_mL_Protease | 3 | NGS-110-003_S3_R1_001 | gzipped FASTQ |
-| 24_ug_mL_Protease | 1 | NGS-110-030_S30_R1_001 | gzipped FASTQ |
-| 24_ug_mL_Protease | 2 | NGS-110-019_S19_R1_001 | gzipped FASTQ |
-| 24_ug_mL_Protease | 3 | NGS-110-008_S8_R1_001 | gzipped FASTQ |
+| 0_005_ug_cm2_Protease | 1 | NGS-110-029_S29_R1_001 | gzipped FASTQ |
+| 0_005_ug_cm2_Protease | 2 | NGS-110-017_S17_R1_001 | gzipped FASTQ |
+| 0_005_ug_cm2_Protease | 3 | NGS-110-011_S11_R1_001 | gzipped FASTQ |
+| 0_08_ug_cm2_Protease | 1 | NGS-110-012_S12_R1_001 | gzipped FASTQ |
+| 0_08_ug_cm2_Protease | 2 | NGS-110-025_S25_R1_001 | gzipped FASTQ |
+| 0_08_ug_cm2_Protease | 3 | NGS-110-006_S6_R1_001 | gzipped FASTQ |
+| 2_ug_cm2_Protease | 1 | NGS-110-004_S4_R1_001 | gzipped FASTQ |
+| 2_ug_cm2_Protease | 2 | NGS-110-026_S26_R1_001 | gzipped FASTQ |
+| 2_ug_cm2_Protease | 3 | NGS-110-003_S3_R1_001 | gzipped FASTQ |
+| 24_ug_cm2_Protease | 1 | NGS-110-030_S30_R1_001 | gzipped FASTQ |
+| 24_ug_cm2_Protease | 2 | NGS-110-019_S19_R1_001 | gzipped FASTQ |
+| 24_ug_cm2_Protease | 3 | NGS-110-008_S8_R1_001 | gzipped FASTQ |
 
 ### Calu-3 dataset
 
@@ -156,7 +156,7 @@ Trimmed reads FASTQ files are collapsed and then reads are mapped to known matur
 
 miRNA counts are used to establish differentially expressed (DE) miRNAs between untreated and treated conditions. This outputs a CSV file containing signifacntly DE miRNAs.
 
-### 5. Pathway enrichment analysis (primary HBECs only)
+### 6. Pathway enrichment analysis (primary HBECs only)
 
 Significant DE miRNAs are subjected to target-gene level and miRNA-level enrichment.
 
@@ -168,7 +168,7 @@ Significant DE miRNAs are subjected to target-gene level and miRNA-level enrichm
 
 ### Software tools
 
-| Software / Resource | Version | Reference |
+| Software  | Version | Reference |
 |---------------------|---------|-----------|
 | Cutadapt | 5.2 | Martin M (2011). *Cutadapt removes adapter sequences from high-throughput sequencing reads.* **EMBnet.journal**, 17(1), 10–12. https://doi.org/10.14806/ej.17.1.200 |
 | FastQC | 0.12.1 | Andrews S (2010). *FastQC: A Quality Control Tool for High Throughput Sequence Data.* Available from: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ |
