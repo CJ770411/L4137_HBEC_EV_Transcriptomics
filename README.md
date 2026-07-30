@@ -47,9 +47,9 @@ This repository contains the code used to obtain the results in the study *Trans
 
 The repository contains the following code:
 
-1. Scripts to re-create the workflow: `cd scripts/workflow/*`
-2. Scripts to re-create the figures: `cd scripts/figures/*`
-3. Supplementary material: `cd supplementary_material`
+1. Scripts to re-create the workflow: `scripts/workflow/*`
+2. Scripts to re-create the figures: `scripts/figures/*`
+3. Supplementary material: `supplementary_material`
 4. Custom-made template bash script: `./bash_template.sh`
 
 
@@ -84,11 +84,11 @@ The following scripts are used for primary HBEC and Calu-3 analysis:
 2. 02_reads_qc.sh
 3. 03_download_mirna_references.sh
 4. 04_collapse_reads.sh
-5. 04_collapse_reads.sh
+5. 05_read_quantification.sh
 6. 06_create_count_matrix.sh
 7. 07_DE_analysis.sh
 
-The following scripts are used for **only** primary HBEC analysis:
+The following scripts are used for primary HBEC analysis **only**:
 
 8. 08_FE_indirect.sh
 9. 09_FE_direct.sh
