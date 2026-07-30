@@ -27,6 +27,17 @@ sbatch run.sh
 cd scripts/workflow/*   
 ```
 
+Table of Contents
+=================
+
+   * [Introduction](#introduction)
+   * [Installation](#installation)
+   * [Scripts](#scripts)
+   * [Methods](#methods)
+   * [Citations](#citations)
+
+
+
 ## Introduction
 
 This repository contains the code used to obtain the results in the study *Transcriptomic analysis of EV miRNA cargo derived from allergen-exposed airway epithelial cells using open-access software*.
