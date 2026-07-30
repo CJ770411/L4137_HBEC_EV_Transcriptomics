@@ -1,3 +1,8 @@
+# Install packages if required
+if (!requireNamespace("BiocManager", quietly=TRUE))
+  install.packages("BiocManager")
+BiocManager::install(c("readr", "multiMiR", "clusterProfiler", "org.Hs.eg.db", "dplyr", "ReactomePA"))
+
 # Load necessary libraries
 library(readr)
 library(multiMiR)

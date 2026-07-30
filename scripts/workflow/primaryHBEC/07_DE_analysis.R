@@ -1,3 +1,8 @@
+# Install packages if required
+if (!requireNamespace("BiocManager", quietly=TRUE))
+  install.packages("BiocManager")
+BiocManager::install(c("edgeR", "readr", "dplyr"))
+
 # Load necessary libraries
 library(edgeR)
 library(readr)

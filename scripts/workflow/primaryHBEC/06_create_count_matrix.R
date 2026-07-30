@@ -1,3 +1,8 @@
+# Install packages if required
+if (!requireNamespace("BiocManager", quietly=TRUE))
+    install.packages("BiocManager")
+BiocManager::install(c("dplyr", "readr"))
+
 # Load necessary libraries
 library(dplyr)
 library(readr)
