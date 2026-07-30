@@ -33,6 +33,7 @@ Table of Contents
    * [Introduction](#introduction)
    * [Installation](#installation)
    * [Scripts](#scripts)
+   * [Input data](#input-data)
    * [Methods](#methods)
    * [Citations](#citations)
 
@@ -88,6 +89,47 @@ The following scripts are used for **only** primary HBEC analysis:
 
 8. 08_FE_indirect.sh
 9. 09_FE_direct.sh
+
+
+## Input data
+
+### Primary HBEC dataset
+
+| Condition | Replicate | Sequencing ID | File type |
+|-----------|-----------|---------------|-----------|
+| PBS | 1 | NGS-110-028_S28_R1_001 | gzipped FASTQ |
+| PBS | 2 | NGS-110-016_S16_R1_001 | gzipped FASTQ |
+| PBS | 3 | NGS-110-007_S7_R1_001 | gzipped FASTQ |
+| 0_005_ug_mL_Protease | 1 | NGS-110-029_S29_R1_001 | gzipped FASTQ |
+| 0_005_ug_mL_Protease | 2 | NGS-110-017_S17_R1_001 | gzipped FASTQ |
+| 0_005_ug_mL_Protease | 3 | NGS-110-011_S11_R1_001 | gzipped FASTQ |
+| 0_08_ug_mL_Protease | 1 | NGS-110-012_S12_R1_001 | gzipped FASTQ |
+| 0_08_ug_mL_Protease | 2 | NGS-110-025_S25_R1_001 | gzipped FASTQ |
+| 0_08_ug_mL_Protease | 3 | NGS-110-006_S6_R1_001 | gzipped FASTQ |
+| 2_ug_mL_Protease | 1 | NGS-110-004_S4_R1_001 | gzipped FASTQ |
+| 2_ug_mL_Protease | 2 | NGS-110-026_S26_R1_001 | gzipped FASTQ |
+| 2_ug_mL_Protease | 3 | NGS-110-003_S3_R1_001 | gzipped FASTQ |
+| 24_ug_mL_Protease | 1 | NGS-110-030_S30_R1_001 | gzipped FASTQ |
+| 24_ug_mL_Protease | 2 | NGS-110-019_S19_R1_001 | gzipped FASTQ |
+| 24_ug_mL_Protease | 3 | NGS-110-008_S8_R1_001 | gzipped FASTQ |
+
+### Calu-3 dataset
+
+| Condition | Replicate | Sequencing ID | File type |
+|-----------|-----------|---------------|-----------|
+| Untreated | 1 | NGS-110-021_S21_R1_001 | gzipped FASTQ |
+| Untreated | 2 | NGS-110-018_S18_R1_001 | gzipped FASTQ |
+| Untreated | 3 | NGS-110-002_S2_R1_001 | gzipped FASTQ |
+| Der_p_1_active | 1 | NGS-110-027_S27_R1_001 | gzipped FASTQ |
+| Der_p_1_active | 2 | NGS-110-005_S5_R1_001 | gzipped FASTQ |
+| Der_p_1_active | 3 | NGS-110-023_S23_R1_001 | gzipped FASTQ |
+| Der_p_1_inactive | 1 | NGS-110-020_S20_R1_001 | gzipped FASTQ |
+| Der_p_1_inactive | 2 | NGS-110-009_S9_R1_001 | gzipped FASTQ |
+| Der_p_1_inactive | 3 | NGS-110-001_S1_R1_001 | gzipped FASTQ |
+| Can_f_1 | 1 | NGS-110-024_S24_R1_001 | gzipped FASTQ |
+| Can_f_1 | 2 | NGS-110-015_S15_R1_001 | gzipped FASTQ |
+| Can_f_1 | 3 | NGS-110-013_S13_R1_001 | gzipped FASTQ |
+
 
 ## Methods
 
