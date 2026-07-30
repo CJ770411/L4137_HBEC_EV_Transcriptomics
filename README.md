@@ -50,6 +50,7 @@ The repository contains the following code:
 1. Scripts to re-create the workflow: `cd scripts/workflow/*`
 2. Scripts to re-create the figures: `cd scripts/figures/*`
 3. Supplementary material: `cd supplementary_material`
+4. Custom-made template bash script: `./bash_template.sh`
 
 
 ## Installation
