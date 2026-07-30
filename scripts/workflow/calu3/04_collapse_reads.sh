@@ -44,7 +44,7 @@
 #SBATCH --job-name=04_collapse_reads                             # Name assigned to job allocation
 #SBATCH --output=../../../logs/calu3/04_collapse_reads/slurm-%x-%j.out               # Standard output log file ("%x" is replaced with job name, "%j" is replaced with job ID)
 #SBATCH --error=../../../logs/calu3/04_collapse_reads/slurm-%x-%j.err                # Standard error log file ("%x" is replaced with job name, "%j" is replaced with job ID)
-#SBATCH --array=0-14                                   # One job per sample (15 samples)
+#SBATCH --array=0-1                                   # One job per sample (12 samples)
 
 # Email notifications for SLURM events (optional - uncomment and edit if desired)
 # #SBATCH --mail-type=<type> # <type> = "BEGIN", "END", "FAIL", "ALL"
