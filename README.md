@@ -25,6 +25,8 @@ sbatch run.sh
 
 ```
 cd scripts/workflow/*   
+
+Rscript my.script
 ```
 
 Table of Contents
